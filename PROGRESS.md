@@ -68,7 +68,8 @@
 - شارك Aboud رابط مختبر Cisco CLI ثلاثي الأبعاد التفاعلي: https://share.gemini.google/tPwQRPfPZwbc
 - يغطي توصيل كابل Console، وفتح غطاء الراوتر، ومقارنة RAM ‏(`running-config`) مع NVRAM ‏(`startup-config`)، وتجربة أوامر Cisco IOS الأساسية داخل محاكاة PuTTY.
 - فحص Muse الرابط في 22 كانون الأول 2026 وتأكد أنه يفتح للعامة بعد رسالة تنبيه Google، وأن التدوير وفتح الغطاء وأمر `enable` يعملون.
-- نُشر عنه في قناة Telegram: https://t.me/AboudLearns/6
+- نُشر عنه مع صورة واجهة المختبر في قناة Telegram: https://t.me/AboudLearns/7
+- نُشر عنه مع الصورة نفسها على LinkedIn: https://www.linkedin.com/feed/update/urn:li:activity:7540986858437120000/
 
 ## حالة التوثيق المقترحة
 
