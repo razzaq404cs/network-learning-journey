@@ -108,3 +108,11 @@
 1. جواب Aboud عن سيناريو PC4 إلى PC1 لإغلاق Day 5 بدليل فهم.
 2. رفع ملفي CLI وLab 03 من Gemini أو مشاركة روابطهما حتى يدخلا الأرشيف.
 3. اعتماد منشور الإطلاق ومنشور التقدم قبل إنشاء/ربط المنصات ونشر أي نص.
+
+### 24 كانون الأول 2026 — Day 5–6 Ethernet LAN Switching & ARP
+
+- شارك Aboud مختبرًا تفاعليًا ثلاثي الأبعاد لدرس Day 06: https://share.gemini.google/H58XdMQKeBcL
+- يغطي تعلّم السويتش لعناوين MAC، وFlooding وForwarding، وARP، وجداول MAC وARP، وفاحص Ethernet Frame.
+- نُشر عنه في قناة Telegram: https://t.me/AboudLearns/10
+- أُرفق الملف النظري المرافق لليومين Day 5 وDay 6: https://t.me/AboudLearns/11
+- حالة الإثبات: دراسة نظرية موثقة؛ Lab Packet Tracer وجواب سيناريو PC4 إلى PC1 لم يكتملا بعد.

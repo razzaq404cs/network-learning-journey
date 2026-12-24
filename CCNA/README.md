@@ -17,3 +17,13 @@
 
 - افتح المختبر: https://share.gemini.google/tPwQRPfPZwbc
 - نُشر في 22 كانون الأول 2026.
+
+## Day 5–6 — Ethernet LAN Switching & ARP
+
+مختبر تفاعلي ثلاثي الأبعاد يوضح تعلّم السويتش لعناوين MAC، والفرق بين Flooding وForwarding، ودور ARP داخل شبكة 192.168.1.0/24 مع سويتشين وأربعة أجهزة.
+
+- افتح المختبر: https://share.gemini.google/H58XdMQKeBcL
+- منشور Telegram: https://t.me/AboudLearns/10
+- الملف النظري المرافق: https://t.me/AboudLearns/11
+- نُشر في 24 كانون الأول 2026.
+- الحالة: درست المادة نظريًا؛ إثبات Lab Packet Tracer وسيناريو الشرح ما زالا قيد الإكمال.
